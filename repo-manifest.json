@@ -1,0 +1,121 @@
+{
+  "event": {
+    "name": "hack25",
+    "slug": "hack25",
+    "repo": "hack25",
+    "topics": [
+      "solution-centre",
+      "hack25",
+      "github",
+      "microsoft-azure",
+      "power-platform",
+      "python",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "collaboration",
+      "prototyping",
+      "challenge1",
+      "large-language-models",
+      "natural-language-processing",
+      "project-assurance",
+      "automation",
+      "evidence-management",
+      "assurance",
+      "llm"
+    ],
+    "technologies": [
+      "GitHub",
+      "Microsoft Azure",
+      "Power Platform",
+      "Python",
+      "Large Language Models",
+      "Natural Language Processing",
+      "HTML",
+      "JavaScript",
+      "D3.js",
+      "Microsoft Copilot",
+      "Microsoft Excel",
+      "Power Query",
+      "CSV",
+      "Data Analysis",
+      "Prompt Engineering",
+      "JSON",
+      "Power BI",
+      "ChatGPT",
+      "Word Documents",
+      "Ollama",
+      "DeepSeek-R1",
+      "LangChain",
+      "Streamlit",
+      "Tesseract OCR",
+      "Agentic AI",
+      "Email Automation",
+      "Data Visualisation",
+      "Data Analytics",
+      "Presentation",
+      "Video"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Automating Success",
+      "challenge_description": "This challenge focuses on improving project assurance by automating the identification of assurance evidence within standard project documentation. Participants are invited to design a solution using large language models to proactively surface relevant evidence items and highlight evidence gaps, reducing manual effort and enabling assurance managers to focus on high\u2011value analysis and insight rather than document searching.",
+      "challenge_slug": "challenge1",
+      "team_name": "Team 1B",
+      "team_slug": "b",
+      "name": "hack25-team-1b",
+      "child_repo_path": "submissions/hack25-challenge1-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack25-team-1b.git",
+      "description": "Team 1B applied structured prompt engineering with Microsoft Copilot to automate assurance evidence identification and scoring across multiple personas, aligned to PEAT success criteria.",
+      "key_outcomes": "Expected to reduce manual assurance effort through repeatable prompt-driven evidence checks, improve consistency of scoring across personas, and enable faster assurance judgements with clearer, auditable evidence trails.",
+      "important_files": [
+        {
+          "path": "LLM Prompts_2.docx",
+          "purpose": "Core prompt and scoring framework defining personas, evidence criteria, thresholds, and scoring rules for assurance assessment."
+        },
+        {
+          "path": "Copilot Evidence.docx",
+          "purpose": "Worked example of Copilot-based assurance analysis, including persona assignment, evidence identification, scoring, and justification."
+        },
+        {
+          "path": "Persona Research.docx",
+          "purpose": "Defines assurance-related personas, their goals, and pain points to guide persona-specific evidence analysis."
+        }
+      ],
+      "required_fields": {
+        "summary": "A Copilot-based assurance approach using structured prompts to automate evidence discovery and scoring across defined personas.",
+        "problem": "Assurance teams face slow, manual evidence searches and inconsistent scoring when reviewing large volumes of documentation.",
+        "approach": "Use explicit prompt structures, persona definitions, and scoring rules to guide Copilot in identifying evidence, applying thresholds, and producing explainable assurance outputs.",
+        "deliverables": "A reusable prompt and scoring framework, persona definitions, and demonstrated Copilot assurance analyses against real documents."
+      },
+      "thumbnail_path": "Hack_25_1B_Assure_R_Us-Wireframe_for_Dashboard.png",
+      "topics": [
+        "solution-centre",
+        "hack25",
+        "challenge1",
+        "microsoft-copilot",
+        "large-language-models",
+        "natural-language-processing",
+        "project-assurance",
+        "automation",
+        "evidence-management",
+        "llm",
+        "prompt-engineering",
+        "assurance-personas"
+      ],
+      "technologies": [
+        "Microsoft Copilot",
+        "Large Language Models",
+        "Natural Language Processing"
+      ],
+      "members": []
+    }
+  ]
+}
